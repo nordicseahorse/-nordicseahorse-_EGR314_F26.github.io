@@ -6,7 +6,17 @@ tags:
 
 ## Team Charter
 
-> "ASU is a comprehensive public research university, measured not by whom it excludes, but by whom it includes and how they succeed; advancing research and discovery of public value; and assuming fundamental responsibility for the economic, social, cultural and overall health of the communities it serves." (ASU's Charter)
+> Team Goals: 
+Stay coordinated throughout the project
+Keep the product simple and understandable
+Deliver a polished user experience
+Ensure the design is realistic to manufacture at small scale
+Balance performance, cost, and complexity effectively
+Create a product that incorporates features that would appeal to construction workers
+Create a design that could be feasibly manufactured at a large scale
+Create a product that seamlessly incorporates into already existing equipment
+Deliver a physical prototype that reliably performs its intended function under realistic conditions.
+
 
 The team came about this team charter ....(add in your words datails on why this is your team's charter)
 
